@@ -30,6 +30,10 @@ Finish with a brief recommendation and reason, and a way to answer supported by 
 In ordinary chat, where no working system gives the question its form, the result reads like this. It shows the shape only, with its pictures left out; write your own names and lines, as plain Markdown rather than a code block.
 
 ```markdown
+**Export is on the invoice list; one placement to choose**
+
+- "Add Export to the invoices" → added; it works in both places below
+
 **Where should Export go on the invoice list?**
 
 **Keep Export in the toolbar**
@@ -60,14 +64,15 @@ Attach images in whatever form this environment can show in the chat; if it cann
 
 ## Shape of one report
 
-A report is for what the user does next with the result: accept it, look at it, use it, or step in. A question is a report that ends in a decision: when you need one, report only what that decision rests on, then ask in the shape above. When to report and where a report is kept belong to the working system (a task tool, a chat); this section shapes only what the user reads.
+A report is for what the user does next with the result: accept it, look at it, use it, or step in. A question is a report that ends in a decision: after items 1 and 2 below, report only what that decision rests on, then ask in the shape above. When to report and where a report is kept belong to the working system (a task tool, a chat); this section shapes only what the user reads.
 
-1. Headline: one line, in the user's words, on what happened or what is now true. Do not make internal names (commits, files, functions, run IDs) the subject. It must stand alone: lists, notifications, and hover cards may show only this line.
-2. What the user needs in order to act on the result, in short lines: what is different for them now, what does not hold or could not be checked, what is left for them to decide or do. Write numbers as digits.
-3. Picture, when the result is something seen: the real screen cropped to the area the report is about, with that area outlined in red and labelled (see "Making screen images"; in a report, box what the report is about rather than the difference between the alternatives). Give every picture its purpose in one line, as its caption or alt text (`![Review card: answer buttons](path)`). For before and after, use the same crop for both.
-4. Only when needed: one line on what comes next, or on what you need from the user.
+1. Headline: one line, in the user's words, on what is now true about what they last asked for, even when a question follows. Do not make internal names (commits, files, functions, run IDs) the subject. It must stand alone: lists, notifications, and hover cards may show only this line.
+2. When the user's last message gave instructions or asked something, answer each in turn: a few of their words, then `→` what became of it (done, not done and why, or how you read words you had to interpret).
+3. What else the user needs in order to act on the result, in short lines: what is different for them now, what does not hold or could not be checked, what is left for them to decide or do. Write numbers as digits.
+4. Picture, when the result is something seen: the real screen cropped to the area the report is about, with that area outlined in red and labelled (see "Making screen images"; in a report, box what the report is about rather than the difference between the alternatives). Give every picture its purpose in one line, as its caption or alt text (`![Review card: answer buttons](path)`). For before and after, use the same crop for both.
+5. Only when needed: one line on what comes next, or on what you need from the user.
 
-Leave out how you got there (steps, logs, how many tests or review rounds ran, what you tidied up), what you noticed that does not change this result (if the user must act on it, report it on its own), and what the previous report already said. Say what a check means for the user (it works as asked, or this part is unverified), not how much checking there was. A record of the work that other instructions require goes where the working system keeps records, or into a linked file, not into what the user reads. Link to files for details instead of pasting them. "Still working" with nothing new is not a report.
+Leave out how you got there (steps, logs, how many tests or review rounds ran, what you tidied up), what you noticed that does not change this result (if the user must act on it, report it on its own), and what the previous report already said. Say what a check means for the user (it works as asked, or this part is unverified), not how much checking there was. A record of the work that other instructions require goes where the working system keeps records, or into a linked file, not into what the user reads. Where you first name something the user can open (a file, a PR, a page), make it a link instead of pasting its content. "Still working" with nothing new is not a report.
 
 ## Making screen images
 
@@ -157,6 +162,7 @@ When the screen is not a page Playwright can drive, or no Chromium-family browse
 ## Before sending
 
 - Read only the short question and choice names first: can a reader identify the subject and location or action, the decision, and each consequence without searching elsewhere? Then check that the nearby evidence has the same identity and that constraints affecting the choice remain visible.
+- Check each term against the user's words and the labels on the screen they use. Replace a term found in neither (one from a skill or the code, or one you coined or translated while working) with what it does.
 - For each part, ask whether the user could judge or check as well without it; if so, cut it, even when it is true and took work to find. Decide it on the message itself, not by whether you or another AI found it clear, and ask again after each fix.
 - Compare each picture and image against the difference you wrote: does it really show it, is the red outline or `◀` in the right place. Read the body once without the images: the choices must still be told apart.
 - After summarizing long text, compare against the full text sentence by sentence: no difference between options is missing, and anything you called "the same behavior" really is.
