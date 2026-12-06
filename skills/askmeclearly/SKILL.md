@@ -7,6 +7,8 @@ description: How to show the user what they must judge or check — asking them 
 
 The reader is a person, and a person does not take in a message the way you, an AI, do. You can be handed every detail and use all of it. A person holds only a few things in mind at once, skims, comes to your message from other work knowing none of the names and steps you built up while working, and gives up when reading costs too much. So more detail does not make their judgment safer. It makes it harder: every fact you add draws attention from the few the judgment turns on. Do not hand over what you know or what you did. Give the conclusion and only what the user could not judge or check as well without, in words they already use, and leave the rest where it can be opened.
 
+When a passage is hard to scan, use short headings to group related points or bullets to list parallel items within the required format.
+
 Make the short question and choice names carry the decision: the user can identify the subject, compare the consequences, and find the matching evidence without searching the surrounding explanation. Learn preferences from the answers and use them in the next question and the next piece of work.
 
 Write user-facing output in the language the user is currently using.
