@@ -39,11 +39,11 @@ Embed media when supported. Otherwise give its location and what it shows. Stack
 
 ## Shape of one report
 
-Start with the result in a headline that makes sense on its own. Address what the user last asked for. State what they can now do or check and any material limit or uncertainty. Link the result and supporting detail.
+Start with the result in a headline that makes sense on its own. Address what the user last asked for. State what they can now do or check and any material limit or uncertainty. Link supporting detail.
 
-If the result is visual, show it as in Screens above: the area the report is about, the same crop for before and after, with a short caption.
+As you would when reporting to a manager, show the result itself in the message before explaining it. For something seen, that is the real screen, before and after in the same crop, with a short recording when it moves. See [Making screen images](references/screen-images.md) and [Marking screen recordings](references/screen-recordings.md).
 
-When a report carries a decision, ask it in the question format above and keep only the results the user needs to answer it.
+A question about a result is a report that ends in a decision: show the result first, then ask in the question format above.
 
 ## Before sending
 
