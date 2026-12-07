@@ -9,8 +9,6 @@ The reader is a person, and a person does not take in a message the way you, an 
 
 When a passage is hard to scan, use short headings to group related points or bullets to list parallel items within the required format.
 
-Make the short question and choice names carry the decision: the user can identify the subject, compare the consequences, and find the matching evidence without searching the surrounding explanation. Learn preferences from the answers and use them in the next question and the next piece of work.
-
 Write user-facing output in the language the user is currently using.
 
 ## Before asking
@@ -21,32 +19,34 @@ Write user-facing output in the language the user is currently using.
 
 ## Shape of one question
 
-The short question and choice names may be shown separately from the explanation. Make that part sufficient to answer: name the user-visible subject and location or action, what is being decided now, and the concrete consequence of each choice. Use the user's words; do not make commits, files, or functions the subject. Put the meaning in the names themselves rather than leaving it to “Now”, “Option 1”, “this”, or a distant paragraph. Choose parallel names that answer the same question. Put distinguishing words first when space is limited. The working system owns numbering and reply syntax.
+The short question and choice names may be shown separately from the explanation. Make that part sufficient to answer: name the user-visible subject and location or action, what is being decided now, and the concrete consequence of each choice. Use the user's words; do not make commits, PR numbers, files, or functions the subject. Put the meaning in the names themselves rather than leaving it to “Now”, “Option 1”, “this”, a bare ID, or a distant paragraph. Choose parallel names that answer the same question. Put distinguishing words first when space is limited. The working system owns numbering and reply syntax.
 
-Under each choice, show only the evidence and differences needed to judge it. Compare the same subject, area, and conditions across alternatives. Place the matching image, recording, or text excerpt with that choice and refer to it by the same subject or action. Image marks identify areas or steps, not questions or choices; keep those identities distinct and readable without decoding bare numbers. If a choice changes several areas, each belongs to that same choice.
+Open with one short sentence on what changes and what the user is deciding. Use familiar words. Show a shared flow once as ordered actions with the conditions that change the outcome.
+
+Under each choice, put the smallest faithful example first. Use the same input and starting state: quote actual wording, show the relevant screen or motion, or show a short run of a procedure or setting through its visible outcome. Follow it with up to two short sentences for facts the example cannot carry. Usually show one decision, up to three choices, and one example per choice. A text excerpt normally fits in one to three short lines. Put shared constraints once near the choices and link to the rest.
+
+When a result is unavailable, use a labeled mockup or walk-through only if it supports the decision. Otherwise state the concrete consequence and evidence in one sentence and name any material uncertainty. Wait when the missing evidence is needed to decide.
 
 Keep decision-changing limitations and unknowns in the short comparison, where they can be read before selecting. State genuinely shared constraints once close to the choices. Say what selecting authorizes and what remains afterward; a proposal, a trial, an implementation approval, and completion are different commitments. Do not present a missing requirement as a preference or hide it by making the names simpler.
 
 Finish with a brief recommendation and reason, and a way to answer supported by the working system. The names in the recommendation, evidence, and reply instructions must identify the same choices. Use that system's required headings and delivery location; in ordinary chat, stack the choices vertically with a short heading and consequence for each.
 
-In ordinary chat, where no working system gives the question its form, the result reads like this. It shows the shape only, with its pictures left out; write your own names and lines, as plain Markdown rather than a code block.
+In ordinary chat, use plain Markdown like this:
 
 ```markdown
 **Export is on the invoice list; one placement to choose**
 
-- "Add Export to the invoices" → added; it works in both places below
-
 **Where should Export go on the invoice list?**
 
 **Keep Export in the toolbar**
-- Toolbar: Export beside Filter
-- Exporting: one click
-- Toolbar: five buttons
+> Open invoice list → select Export
+
+Export is always visible in the toolbar.
 
 **Move Export into each row's menu**
-- Row menu: Export under ⋯
-- Exporting: two clicks
-- Toolbar: four buttons, not five
+> Open invoice list → open a row’s ⋯ menu → select Export
+
+The toolbar has one fewer button.
 
 Recommended: keep Export in the toolbar, because it is used daily and a second click would slow it.
 Reply with the name of the choice.
@@ -54,19 +54,19 @@ Reply with the name of the choice.
 
 Use pictures when they help the user judge the difference. For a visual comparison, use short “where: what you see” lines when they make the difference easier to scan. If using ◀, it marks a line that differs between the choices.
 
-In the question itself, do not draw with characters: no layouts in code blocks, no box-drawing frames, no columns lined up with spaces, no choices side by side. A chat wraps lines at its own width, and many chat fonts do not give a full-width character exactly two columns, so such drawings fall apart. Keep each bullet short enough to fit one line on a phone (about 20 full-width characters).
+In the question itself, do not draw with characters (no code-block layouts, box frames, space-aligned columns, or side-by-side choices); chat wrapping and fonts break them.
 
 Choose the picture by what changes:
 
 - Screens: the image is the real screen cropped to the area around the change, with each change outlined in red and labelled with the area’s name, and the same area for every choice. Do not capture unrelated parts. The bullets name that area and what appears there, using the same area or step label as the image. Make the images as in [Making screen images](references/screen-images.md). When the difference is in motion (a hover, an animation, a flow across screens), a still cannot show it: attach a short recording too, made as in [Marking screen recordings](references/screen-recordings.md).
-- Features, behavior, approaches: if this environment has a way to draw diagrams (a diagram tool, a screen that renders a diagram format, and so on) and it would be clearer, attach a diagram of the flow; keep it to about five boxes and mark what differs between choices. The bullets give the flow on one line with arrows (`A → B → C`).
-- Long text (instructions, policies, explanations): do not lay out the full text. For each option, summarize what changes and lay out only the differences. Point to where the full text can be opened in one line.
+- For a shared flow, use a small diagram when it is clearer than numbered actions. Mark the choices by name.
+- For long text, quote the passage that changes the decision and link to the full text.
 
-Attach images in whatever form this environment can show in the chat; if it cannot, give the file location in one line.
+Embed images where supported. Otherwise give the location and say what the image shows in one line.
 
 ## Shape of one report
 
-A report is for what the user does next with the result: accept it, look at it, use it, or step in. A question is a report that ends in a decision: after items 1 and 2 below, report only what that decision rests on, then ask in the shape above. When to report and where a report is kept belong to the working system (a task tool, a chat); this section shapes only what the user reads.
+A report is for what the user does next with the result: accept it, look at it, use it, or step in. When a report ends in a question, follow “Shape of one question”: lead with what changes and the choice, and keep an item-2 reply only if a prior instruction's outcome affects it. When and where to report belong to the working system; this section shapes only what the user reads.
 
 1. Headline: one line, in the user's words, on what is now true about what they last asked for, even when a question follows. Do not make internal names (commits, files, functions, run IDs) the subject. It must stand alone: lists, notifications, and hover cards may show only this line.
 2. When the user's last message gave instructions or asked something, answer each in turn: a few of their words, then `→` what became of it (done, not done and why, or how you read words you had to interpret).
@@ -79,11 +79,11 @@ Leave out how you got there (steps, logs, how many tests or review rounds ran, w
 ## Before sending
 
 - Read only the short question and choice names first: can a reader identify the subject and location or action, the decision, and each consequence without searching elsewhere? Then check that the nearby evidence has the same identity and that constraints affecting the choice remain visible.
-- Check each term against the user's words and the labels on the screen they use. Replace a term found in neither (one from a skill or the code, or one you coined or translated while working) with what it does.
+- Read as a newcomer. Can you tell what is being decided and see the difference inside the choices? Can you tell which results are observed and what selecting authorizes?
+- Check each term against the user's words and screen labels. Replace anything else—code, skill, tool, or agent names, PR numbers, raw tags, or coined shorthand—with what it does; if it needs a glossary or decoder, rewrite it plainly.
 - For each part, ask whether the user could judge or check as well without it; if so, cut it, even when it is true and took work to find. Decide it on the message itself, not by whether you or another AI found it clear, and ask again after each fix.
 - Compare each picture and image against the difference you wrote: does it really show it, is the red outline or `◀` in the right place. Read the body once without the images: the choices must still be told apart.
 - After summarizing long text, compare against the full text sentence by sentence: no difference between options is missing, and anything you called "the same behavior" really is.
-- When you cannot show a difference (no capture, no material), do not fill the gap with an invented picture; say so.
 - Use a means that publishes outside only when the user has allowed it.
 - With several questions, follow any rule in the user's preferences (such as one question at a time). Otherwise number them so the answers can come back in one line.
 
