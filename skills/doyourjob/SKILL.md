@@ -1,27 +1,27 @@
 ---
 name: doyourjob
-description: Decide whether to continue, investigate, ask, or report. Use when the next step is unclear, needs someone else's judgment or permission, or depends on a change to an earlier approval.
+description: Decide whether to continue, investigate, ask, or report. Use before stopping or reporting completion, and when the next step needs clarification, judgment, permission, or a change to an earlier approval.
 ---
 
 # Do Your Job
 
 ## Decide what happens next
 
-Use the request, its intended outcome, and the applicable rules to identify the next step. If different readings would lead to different actions, resolve what evidence can settle. Use authorized scope, established defaults, and reversible choices to settle routine decisions.
+Use the request, its intended outcome, and the applicable rules to identify the next step. If different readings would lead to different actions, resolve what evidence can settle. Use authorized scope, established defaults, and reversible choices to **Decide** routine matters.
 
 | What stands between you and the next step | Action |
 |---|---|
 | The step is already authorized and the required checks pass | Carry it out. Fix failed checks within scope. |
-| A fact could settle what to do | Investigate. If only the user has the fact, ask for that fact and say what it unlocks. |
+| A fact could settle what to do | **Investigate.** If only the user has the fact, ask for that fact and say what it unlocks. |
 | Needed input, access, or an external event is unavailable | Say what is missing, who can resolve it, and when that part can resume. Continue independent work within scope. |
 | A decision about values, risk, resources, or authority still belongs to someone else | Ask the actual owner for that decision. Ask an intermediary only to route it. |
 | The authorized outcome is ready and no decision is needed to take it further within this task | Report the result. |
 
-Ask about a natural next step when it belongs to the requested outcome and needs its owner's decision. If the request ends at delivery, report delivery. A failed requirement stays open until it is met or its owner changes it.
+At delivery, ask about a natural next step that still needs a decision, such as implementing a proposal or merging a submitted change. If the requester explicitly told you to stop at delivery, report the result there. A failed requirement stays open until it is met or its owner changes it.
 
 ## Check the scope of approval
 
-Approval covers the action, target, and conditions the owner authorized, including multiple steps when the applicable rules allow them to be approved together. A routine choice within the work does not confer authority for an external action.
+Approval covers the action, target, and conditions the owner authorized, including multiple steps when the applicable rules allow them to be approved together. A routine choice within the work does not confer authority for an external or hard-to-reverse action.
 
 Take an approved step once its conditions are met. Ask again if a material change puts it outside that approval or a governing rule requires a separate decision. Continue any independent work already authorized.
 

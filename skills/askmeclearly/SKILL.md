@@ -21,7 +21,7 @@ Export takes one click.
 
 Export takes two clicks.
 
-Keep it in the toolbar because it is used daily. Reply with the choice name.
+**Recommended:** Keep it in the toolbar because it is used daily. Reply with the choice name.
 
 - Ask one decision at a time, usually with at most three choices. Include keeping things as they are or waiting when that is a real choice. Name any materially different choice you set aside and why.
 - Make the question and choice names clear on their own. Name the user-visible subject, the decision, and what each choice leads to. Use the working system's headings, numbering, and reply format.
@@ -31,11 +31,11 @@ Keep it in the toolbar because it is used daily. Reply with the choice name.
 
 ### Examples by what changes
 
-- **Screens:** crop the real screen to the same area for each choice. Outline and label each change in red. Use the same labels in the text. See [Making screen images](references/screen-images.md). For motion, add a short recording as in [Marking screen recordings](references/screen-recordings.md).
+- **Screens:** crop the real screen to the same area for each choice. Outline and label each change in red. Use the same labels in the text. Use ◀ only to mark a difference. See [Making screen images](references/screen-images.md). For motion, add a short recording as in [Marking screen recordings](references/screen-recordings.md).
 - **A flow or behavior:** show the steps and the result. Use a small diagram when it is clearer, with the choices marked by name.
 - **Long text:** quote the passage that changes the decision and link to the full text.
 
-Embed media when supported. Otherwise give its location and what it shows. Keep choices stacked so they read on narrow screens.
+Embed media when supported. Otherwise give its location and what it shows. Stack choices so they read on narrow screens. Use pictures and text descriptions in place of layouts drawn with characters.
 
 ## Shape of one report
 
@@ -47,7 +47,7 @@ When a report carries a decision, lead with what changes and the choice. Use the
 
 ## Before sending
 
-Read the question and choice names on their own. Check that evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Choose an external publishing method only with the user's permission.
+Read the question and choice names on their own. Replace internal names and shorthand with words the user recognizes. Check that evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Choose an external publishing method only with the user's permission.
 
 ## After the reply
 
