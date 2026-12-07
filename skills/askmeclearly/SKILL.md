@@ -1,95 +1,57 @@
 ---
 name: askmeclearly
-description: How to show the user what they must judge or check — asking them to decide, and reporting progress or results they will check — through to learning the user's preferences from the answers. Read this before asking the user for any judgment — which change to accept or which alternative to choose, which direction or approach to confirm before building, or which screen, feature, or text option to choose — and before writing a progress or result report the user will read. Use it for one question or several, before a change or after it. Use it to write a question or report once the need for it is established.
+description: Write clear questions, progress reports, and results for the user once the need to ask or report is established. Show concrete examples of the choices and learn lasting preferences from the answers.
 ---
 
 # askmeclearly
 
-The reader is a person, and a person does not take in a message the way you, an AI, do. You can be handed every detail and use all of it. A person holds only a few things in mind at once, skims, comes to your message from other work knowing none of the names and steps you built up while working, and gives up when reading costs too much. So more detail does not make their judgment safer. It makes it harder: every fact you add draws attention from the few the judgment turns on. Do not hand over what you know or what you did. Give the conclusion and only what the user could not judge or check as well without, in words they already use, and leave the rest where it can be opened.
-
-When a passage is hard to scan, use short headings to group related points or bullets to list parallel items within the required format.
-
-Write user-facing output in the language the user is currently using.
-
-## Before drafting a question
-
-- Use the decision and recipient already identified by the applicable rules. The doyourjob skill, when available, covers whether to continue or ask.
-- Read the user's preferences kept in this environment (memory, instruction files, and so on) and apply them to how you ask and to what the options contain.
-- One question is one decision. Identify what the user is choosing now: an alternative, acceptance of a result, or permission to start a defined scope. Keep the alternatives on that same axis. Include the current state or deferral when it is a real choice; do not require a “Now + numbered options” set. Usually show at most three actionable alternatives; narrow a larger set yourself and name any materially different discarded choice and reason so the user can overturn it.
+Lead with what changes for the user. Show what they would see or get before explaining it. Use their language and familiar terms, and check their preferences before writing. Use the decision and recipient already identified by doyourjob or the applicable rules.
 
 ## Shape of one question
-
-The short question and choice names may be shown separately from the explanation. Make that part sufficient to answer: name the user-visible subject and location or action, what is being decided now, and the concrete consequence of each choice. Use the user's words; do not make commits, PR numbers, files, or functions the subject. Put the meaning in the names themselves rather than leaving it to “Now”, “Option 1”, “this”, a bare ID, or a distant paragraph. Choose parallel names that answer the same question. Put distinguishing words first when space is limited. The working system owns numbering and reply syntax.
-
-Open with one short sentence on what changes and what the user is deciding. Use familiar words. Show a shared flow once as ordered actions with the conditions that change the outcome.
-
-Under each choice, put the smallest faithful example first. Use the same input and starting state: quote actual wording, show the relevant screen or motion, or show a short run of a procedure or setting through its visible outcome. Follow it with up to two short sentences for facts the example cannot carry. Usually show one example per choice. A text excerpt normally fits in one to three short lines. Put shared constraints once near the choices and link to the rest.
-
-When a result is unavailable, use a labeled mockup or walk-through only if it supports the decision. Otherwise state the concrete consequence and evidence in one sentence and name any material uncertainty.
-
-Keep decision-changing limitations, unknowns, and material objections next to the choices. Say what selecting authorizes and what remains afterward. A proposal, a trial, an implementation approval, and completion are different commitments. If the same answer authorizes several steps, make that scope visible once. Describe unmet requirements plainly without presenting them as preferences.
-
-Finish with a brief recommendation and reason, the condition that would change the recommendation when it matters, and a way to answer supported by the working system. The names in the recommendation, evidence, and reply instructions must identify the same choices. Use that system's required headings and delivery location; in ordinary chat, stack the choices vertically with a short heading and consequence for each.
-
-In ordinary chat, use plain Markdown like this:
-
-```markdown
-**Export is on the invoice list; one placement to choose**
 
 **Where should Export go on the invoice list?**
 
 **Keep Export in the toolbar**
 > Open invoice list → select Export
 
-Export is always visible in the toolbar.
+Export takes one click.
 
-**Move Export into each row's menu**
-> Open invoice list → open a row’s ⋯ menu → select Export
+**Move Export to each row's menu**
+> Open invoice list → open the row menu → select Export
 
-The toolbar has one fewer button.
+Export takes two clicks.
 
-Recommended: keep Export in the toolbar, because it is used daily and a second click would slow it.
-Reply with the name of the choice.
-```
+Keep it in the toolbar because it is used daily. Reply with the choice name.
 
-Use pictures when they help the user judge the difference. For a visual comparison, use short “where: what you see” lines when they make the difference easier to scan. If using ◀, it marks a line that differs between the choices.
+- Ask one decision at a time, usually with at most three choices. Include keeping things as they are or waiting when that is a real choice. Name any materially different choice you set aside and why.
+- Make the question and choice names clear on their own. Name the user-visible subject, the decision, and what each choice leads to. Use the working system's headings, numbering, and reply format.
+- Give each choice the smallest faithful example from the same starting point. Quote the actual wording, show the screen or motion, or show a short run of the feature. Add up to two short sentences for what the example cannot show. When real material is unavailable, label a mockup or walk-through, or state the consequence and its uncertainty.
+- Show shared steps and conditions once. Make clear which stages the choice authorizes, such as a trial, implementation, or release, and which still need a decision. Keep limits, unknowns, and objections that could change the answer beside the choices. Describe unmet requirements as such.
+- End with the recommended choice and why. Include any condition that could change the recommendation, and say how to reply.
 
-In the question itself, do not draw with characters (no code-block layouts, box frames, space-aligned columns, or side-by-side choices); chat wrapping and fonts break them.
+### Examples by what changes
 
-Choose the picture by what changes:
+- **Screens:** crop the real screen to the same area for each choice. Outline and label each change in red. Use the same labels in the text. See [Making screen images](references/screen-images.md). For motion, add a short recording as in [Marking screen recordings](references/screen-recordings.md).
+- **A flow or behavior:** show the steps and the result. Use a small diagram when it is clearer, with the choices marked by name.
+- **Long text:** quote the passage that changes the decision and link to the full text.
 
-- Screens: the image is the real screen cropped to the area around the change, with each change outlined in red and labelled with the area’s name, and the same area for every choice. Do not capture unrelated parts. The bullets name that area and what appears there, using the same area or step label as the image. Make the images as in [Making screen images](references/screen-images.md). When the difference is in motion (a hover, an animation, a flow across screens), a still cannot show it: attach a short recording too, made as in [Marking screen recordings](references/screen-recordings.md).
-- For a shared flow, use a small diagram when it is clearer than numbered actions. Mark the choices by name.
-- For long text, quote the passage that changes the decision and link to the full text.
-
-Embed images where supported. Otherwise give the location and say what the image shows in one line.
+Embed media when supported. Otherwise give its location and what it shows. Keep choices stacked so they read on narrow screens.
 
 ## Shape of one report
 
-A report is for what the user does next with the result: accept it, look at it, use it, or step in. When a report ends in a question, follow “Shape of one question”: lead with what changes and the choice, and keep an item-2 reply only if a prior instruction's outcome affects it. When and where to report belong to the working system; this section shapes only what the user reads.
+Start with the result in a headline that makes sense on its own. Address what the user last asked for. State what they can now do or check and any material limit or uncertainty. Link the result and supporting detail.
 
-1. Headline: one line, in the user's words, on what is now true about what they last asked for, even when a question follows. Do not make internal names (commits, files, functions, run IDs) the subject. It must stand alone: lists, notifications, and hover cards may show only this line.
-2. When the user's last message gave instructions or asked something, answer each in turn: a few of their words, then `→` what became of it (done, not done and why, or how you read words you had to interpret).
-3. What else the user needs in order to act on the result, in short lines: what is different for them now, what does not hold or could not be checked, what is left for them to decide or do. Write numbers as digits.
-4. Picture, when the result is something seen: the real screen cropped to the area the report is about, with that area outlined in red and labelled (see [Making screen images](references/screen-images.md); in a report, box what the report is about rather than the difference between the alternatives). Give every picture its purpose in one line, as its caption or alt text (`![Review card: answer buttons](path)`). For before and after, use the same crop for both.
-5. Only when needed: one line on what comes next, or on what you need from the user.
+If the result is visual, show the relevant area of the real screen, outlined in red and labelled. Use the same crop for before and after. Give the image a short caption. Follow [Making screen images](references/screen-images.md).
 
-Leave out how you got there (steps, logs, how many tests or review rounds ran, what you tidied up), what you noticed that does not change this result (if the user must act on it, report it on its own), and what the previous report already said. Say what a check means for the user (it works as asked, or this part is unverified), not how much checking there was. A record of the work that other instructions require goes where the working system keeps records, or into a linked file, not into what the user reads. Where you first name something the user can open (a file, a PR, a page), make it a link instead of pasting its content. "Still working" with nothing new is not a report.
+When a report carries a decision, lead with what changes and the choice. Use the question format above and include only prior results that bear on it.
 
 ## Before sending
 
-- Read only the short question and choice names first: can a reader identify the subject and location or action, the decision, and each consequence without searching elsewhere? Then check that the nearby evidence has the same identity and that constraints affecting the choice remain visible.
-- Read as a newcomer. Can you tell what is being decided and see the difference inside the choices? Can you tell which results are observed and what selecting authorizes?
-- Check each term against the user's words and screen labels. Replace anything else—code, skill, tool, or agent names, PR numbers, raw tags, or coined shorthand—with what it does; if it needs a glossary or decoder, rewrite it plainly.
-- For each part, ask whether the user could judge or check as well without it; if so, cut it, even when it is true and took work to find. Decide it on the message itself, not by whether you or another AI found it clear, and ask again after each fix.
-- Compare each picture and image against the difference you wrote: does it really show it, is the red outline or `◀` in the right place. Read the body once without the images: the choices must still be told apart.
-- Verify long-text excerpts against the source. Keep any omitted condition that could change the choice.
-- Use a means that publishes outside only when the user has allowed it.
-- With several questions, follow any rule in the user's preferences (such as one question at a time). Otherwise number them so the answers can come back in one line.
+Read the question and choice names on their own. Check that evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Choose an external publishing method only with the user's permission.
 
 ## After the reply
 
-- Read which choices and conditions the reply actually resolves. Use the working system to record the answer.
+Read which choices and conditions the reply resolves. Use the working system to record the answer.
 
 ## Learning preferences from the answers
 
