@@ -26,7 +26,7 @@ Export takes two clicks.
 - Ask one decision at a time, usually with at most three choices. Include keeping things as they are or waiting when that is a real choice. Name any materially different choice you set aside and why.
 - Make the question and choice names clear on their own. Name the user-visible subject, the decision, and what each choice leads to. Use the working system's headings, numbering, and reply format.
 - Give each choice the smallest faithful example from the same starting point. Quote the actual wording, show the screen or motion, or show a short run of the feature. Add up to two short sentences for what the example cannot show. When real material is unavailable, label a mockup or walk-through, or state the consequence and its uncertainty.
-- Show shared steps and conditions once. Make clear which stages the choice authorizes, such as a trial, implementation, or release, and which still need a decision. Keep limits, unknowns, and objections that could change the answer beside the choices. Describe unmet requirements as such.
+- Make clear which stages the choice authorizes, such as a trial, implementation, or release, and which still need a decision. Keep limits, unknowns, and objections that could change the answer beside the choices. Describe unmet requirements as such.
 - End with the recommended choice and why. Include any condition that could change the recommendation, and say how to reply.
 
 ### Examples by what changes
@@ -47,7 +47,7 @@ When a report carries a decision, lead with what changes and the choice. Use the
 
 ## Before sending
 
-Read the question and choice names on their own. Replace internal names and shorthand with words the user recognizes. Check that evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Choose an external publishing method only with the user's permission.
+Read the whole message top to bottom as the user will. They should never read the same thing twice or go back up to answer: put each thing where they first need it. Read the question and choice names on their own. Replace internal names and shorthand with words the user recognizes. Check that evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Choose an external publishing method only with the user's permission.
 
 ## After the reply
 
