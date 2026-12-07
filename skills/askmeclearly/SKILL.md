@@ -1,6 +1,6 @@
 ---
 name: askmeclearly
-description: How to show the user what they must judge or check — asking them to decide, and reporting progress or results they will check — through to learning the user's preferences from the answers. Read this before asking the user for any judgment — which change to accept or which alternative to choose, which direction or approach to confirm before building, or which screen, feature, or text option to choose — and before writing a progress or result report the user will read. Use it for one question or several, before a change or after it. Skip it for what research can settle and for what you have been trusted to decide yourself.
+description: How to show the user what they must judge or check — asking them to decide, and reporting progress or results they will check — through to learning the user's preferences from the answers. Read this before asking the user for any judgment — which change to accept or which alternative to choose, which direction or approach to confirm before building, or which screen, feature, or text option to choose — and before writing a progress or result report the user will read. Use it for one question or several, before a change or after it. Use it to write a question or report once the need for it is established.
 ---
 
 # askmeclearly
@@ -11,9 +11,9 @@ When a passage is hard to scan, use short headings to group related points or bu
 
 Write user-facing output in the language the user is currently using.
 
-## Before asking
+## Before drafting a question
 
-- Confirm that the user's judgment is really needed. Fix an unmet requirement within your authority, or report it as unmet; do not ask the user to accept it as though it were an equivalent alternative.
+- Use the decision and recipient already identified by the applicable rules. The doyourjob skill, when available, covers whether to continue or ask.
 - Read the user's preferences kept in this environment (memory, instruction files, and so on) and apply them to how you ask and to what the options contain.
 - One question is one decision. Identify what the user is choosing now: an alternative, acceptance of a result, or permission to start a defined scope. Keep the alternatives on that same axis. Include the current state or deferral when it is a real choice; do not require a “Now + numbered options” set. Usually show at most three actionable alternatives; narrow a larger set yourself and name any materially different discarded choice and reason so the user can overturn it.
 
@@ -23,13 +23,13 @@ The short question and choice names may be shown separately from the explanation
 
 Open with one short sentence on what changes and what the user is deciding. Use familiar words. Show a shared flow once as ordered actions with the conditions that change the outcome.
 
-Under each choice, put the smallest faithful example first. Use the same input and starting state: quote actual wording, show the relevant screen or motion, or show a short run of a procedure or setting through its visible outcome. Follow it with up to two short sentences for facts the example cannot carry. Usually show one decision, up to three choices, and one example per choice. A text excerpt normally fits in one to three short lines. Put shared constraints once near the choices and link to the rest.
+Under each choice, put the smallest faithful example first. Use the same input and starting state: quote actual wording, show the relevant screen or motion, or show a short run of a procedure or setting through its visible outcome. Follow it with up to two short sentences for facts the example cannot carry. Usually show one example per choice. A text excerpt normally fits in one to three short lines. Put shared constraints once near the choices and link to the rest.
 
-When a result is unavailable, use a labeled mockup or walk-through only if it supports the decision. Otherwise state the concrete consequence and evidence in one sentence and name any material uncertainty. Wait when the missing evidence is needed to decide.
+When a result is unavailable, use a labeled mockup or walk-through only if it supports the decision. Otherwise state the concrete consequence and evidence in one sentence and name any material uncertainty.
 
-Keep decision-changing limitations and unknowns in the short comparison, where they can be read before selecting. State genuinely shared constraints once close to the choices. Say what selecting authorizes and what remains afterward; a proposal, a trial, an implementation approval, and completion are different commitments. Do not present a missing requirement as a preference or hide it by making the names simpler.
+Keep decision-changing limitations and unknowns next to the choices. Say what selecting authorizes and what remains afterward. Describe unmet requirements plainly.
 
-Finish with a brief recommendation and reason, and a way to answer supported by the working system. The names in the recommendation, evidence, and reply instructions must identify the same choices. Use that system's required headings and delivery location; in ordinary chat, stack the choices vertically with a short heading and consequence for each.
+Finish with a brief recommendation and reason, the condition that would change the recommendation when it matters, and a way to answer supported by the working system. The names in the recommendation, evidence, and reply instructions must identify the same choices. Use that system's required headings and delivery location; in ordinary chat, stack the choices vertically with a short heading and consequence for each.
 
 In ordinary chat, use plain Markdown like this:
 
@@ -84,13 +84,11 @@ Leave out how you got there (steps, logs, how many tests or review rounds ran, w
 - For each part, ask whether the user could judge or check as well without it; if so, cut it, even when it is true and took work to find. Decide it on the message itself, not by whether you or another AI found it clear, and ask again after each fix.
 - Compare each picture and image against the difference you wrote: does it really show it, is the red outline or `◀` in the right place. Read the body once without the images: the choices must still be told apart.
 - After summarizing long text, compare against the full text sentence by sentence: no difference between options is missing, and anything you called "the same behavior" really is.
-- Use a means that publishes outside only when the user has allowed it.
 - With several questions, follow any rule in the user's preferences (such as one question at a time). Otherwise number them so the answers can come back in one line.
 
 ## After the reply
 
-- Read the answer per number. Treat an unanswered question as pending; do not decide it yourself.
-- Record what was decided and proceed as the working system and the user's instructions direct.
+- Read which choices and conditions the reply actually resolves. Use the working system to record the answer.
 
 ## Learning preferences from the answers
 
