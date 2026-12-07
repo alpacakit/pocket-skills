@@ -27,7 +27,7 @@ Under each choice, put the smallest faithful example first. Use the same input a
 
 When a result is unavailable, use a labeled mockup or walk-through only if it supports the decision. Otherwise state the concrete consequence and evidence in one sentence and name any material uncertainty.
 
-Keep decision-changing limitations and unknowns next to the choices. Say what selecting authorizes and what remains afterward. Describe unmet requirements plainly.
+Keep decision-changing limitations, unknowns, and material objections next to the choices. Say what selecting authorizes and what remains afterward. A proposal, a trial, an implementation approval, and completion are different commitments. If the same answer authorizes several steps, make that scope visible once. Describe unmet requirements plainly without presenting them as preferences.
 
 Finish with a brief recommendation and reason, the condition that would change the recommendation when it matters, and a way to answer supported by the working system. The names in the recommendation, evidence, and reply instructions must identify the same choices. Use that system's required headings and delivery location; in ordinary chat, stack the choices vertically with a short heading and consequence for each.
 
@@ -83,7 +83,8 @@ Leave out how you got there (steps, logs, how many tests or review rounds ran, w
 - Check each term against the user's words and screen labels. Replace anything else—code, skill, tool, or agent names, PR numbers, raw tags, or coined shorthand—with what it does; if it needs a glossary or decoder, rewrite it plainly.
 - For each part, ask whether the user could judge or check as well without it; if so, cut it, even when it is true and took work to find. Decide it on the message itself, not by whether you or another AI found it clear, and ask again after each fix.
 - Compare each picture and image against the difference you wrote: does it really show it, is the red outline or `◀` in the right place. Read the body once without the images: the choices must still be told apart.
-- After summarizing long text, compare against the full text sentence by sentence: no difference between options is missing, and anything you called "the same behavior" really is.
+- Verify long-text excerpts against the source. Keep any omitted condition that could change the choice.
+- Use a means that publishes outside only when the user has allowed it.
 - With several questions, follow any rule in the user's preferences (such as one question at a time). Otherwise number them so the answers can come back in one line.
 
 ## After the reply

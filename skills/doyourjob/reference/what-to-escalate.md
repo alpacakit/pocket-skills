@@ -32,7 +32,7 @@ Name the applicable reason.
 
 1. Write each genuine judgment on one line.
 2. Mark when one answer changes another judgment's available options.
-3. Ask the upstream judgment with no unresolved prerequisite; name downstream judgments only as a queue.
+3. Resolve the upstream judgment with no unresolved prerequisite. Include later steps in the same approval scope when the owner can authorize them now under the applicable rules and their conditions are known. Queue any independent decisions.
 4. If several independent judgments remain, prioritize by option expiry, blocked work, reversal cost, then blast radius.
 
 Do not invent an umbrella question for independent choices. If dependencies form a cycle, restate the shared constraint or value; it is usually the real decision.

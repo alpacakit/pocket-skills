@@ -1,6 +1,6 @@
 ---
 name: doyourjob
-description: Apply the classification and ownership rules in this skill to take open work to the decision owner's boundary. Investigate facts, make authorized routine decisions, and route the smallest remaining genuine judgment to its actual owner. Use before asking the user to decide or making a consequential choice when unresolved work turns on values, risk, resources, authority, or a hard-to-reverse commitment. Skip direct fact retrieval and work settled by evidence, authorized scope, convention, clear dominance, or cheap reversibility.
+description: Apply the classification and ownership rules in this skill to take open work to the decision owner's boundary. Investigate facts, make authorized routine decisions, and route the smallest remaining genuine judgment to its actual owner. Use at a consequential choice or when finishing authorized work if the next step turns on values, risk, resources, authority, or a hard-to-reverse commitment. Skip direct fact retrieval and work settled by evidence, authorized scope, convention, clear dominance, or cheap reversibility.
 ---
 
 # Do Your Job
@@ -34,7 +34,7 @@ Escalate to the actual owner of the value, risk, resource, or outward commitment
 |---|---|
 | A missing fact can change the decision | Find it. Ask only its source if you cannot retrieve it yourself. |
 | An external dependency blocks part of the work | Identify what unblocks it and who can do that. Continue any authorized work the blocker does not affect. |
-| A genuine judgment remains | Identify the person who owns it and the next decision they need to make. Preserve the existing authority boundary. |
+| A genuine judgment remains, including permission for a natural next step | Identify the person who owns it and ask only for the decision still needed. |
 | Work is ready and the next step is already authorized | Carry out the next step. Report the result once the authorized work ends. |
 
 When a requirement is unmet, fix it within your authority or treat it as an open condition. Review the evidence, allowed alternatives, and what would change your recommendation before escalating a decision. Use askmeclearly, when available, to write the question or report. Use the working system to record the decision, request, or report.

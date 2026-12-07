@@ -14,4 +14,4 @@ A team asks which candidate to hire. One candidate leads on the stated criteria,
 
 ## Continue once the owner has authorized the work
 
-The user authorizes opening a pull request, merging after checks, and installing the result. Check the reviewed revision and the required results, then carry out the approved operations. If the revision changes or checks fail, resolve that within scope before merging. Ask only if a new decision belongs to the user.
+The user authorizes opening a pull request, merging after checks, and installing the result. Check the reviewed revision and the required results, then carry out the approved operations. If the revision changes or checks fail, resolve that within scope before merging. Ask only if a new decision belongs to the user. If the user authorizes submission only, open the pull request and ask for permission to merge.
