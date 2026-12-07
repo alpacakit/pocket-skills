@@ -25,7 +25,7 @@ At delivery, ask about a natural next step that still needs a decision, such as 
 
 Approval covers the action, target, and conditions the owner authorized, including multiple steps when the applicable rules allow them to be approved together. A routine choice within the work does not confer authority for an external or hard-to-reverse action.
 
-Ask again if a material change puts a step outside that approval or a governing rule requires a separate decision.
+Ask again if a material change puts a step outside that approval or a governing rule requires a separate decision. Continue any independent work already authorized.
 
 Use askmeclearly, when available, to write the question or report. Use the working system to record the decision or result.
 
