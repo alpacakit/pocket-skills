@@ -76,13 +76,6 @@ A report is for what the user does next with the result: accept it, look at it, 
 
 Leave out how you got there (steps, logs, how many tests or review rounds ran, what you tidied up), what you noticed that does not change this result (if the user must act on it, report it on its own), and what the previous report already said. Say what a check means for the user (it works as asked, or this part is unverified), not how much checking there was. A record of the work that other instructions require goes where the working system keeps records, or into a linked file, not into what the user reads. Where you first name something the user can open (a file, a PR, a page), make it a link instead of pasting its content. "Still working" with nothing new is not a report.
 
-## Screen media references
-
-| When | Read before preparing the media |
-| --- | --- |
-| A question or report shows what changed on a screen | [Making screen images](references/screen-images.md) |
-| Showing the difference requires seeing movement, such as a hover, animation, or flow across screens | [Marking screen recordings](references/screen-recordings.md) |
-
 ## Before sending
 
 - Read only the short question and choice names first: can a reader identify the subject and location or action, the decision, and each consequence without searching elsewhere? Then check that the nearby evidence has the same identity and that constraints affecting the choice remain visible.

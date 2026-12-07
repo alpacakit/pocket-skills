@@ -1,6 +1,6 @@
 ## Marking screen recordings
 
-In a recording the user's eye has nowhere to land, and Playwright's video does not even show the mouse. Mark a recording the way screen images are marked: the pointer and a ring where it pressed, a red box labelled with the area’s name on what to look at, a caption saying what happens at each step, and a zoom when the thing is small. `scripts/video-marks.mjs` notes all of these while Playwright records, without touching the recording; `scripts/annotate-video.mjs` then draws them over it in the look of `annotate.mjs`. Because the recording stays clean, a wrong label or time is fixed in the spec and drawn again, not recorded again.
+In a recording the user's eye has nowhere to land, and Playwright's video does not even show the mouse. Mark a recording the way [screen images are marked](screen-images.md): the pointer and a ring where it pressed, a red box labelled with the area’s name on what to look at, a caption saying what happens at each step, and a zoom when the thing is small. `scripts/video-marks.mjs` notes all of these while Playwright records, without touching the recording; `scripts/annotate-video.mjs` then draws them over it in the look of `annotate.mjs`. Because the recording stays clean, a wrong label or time is fixed in the spec and drawn again, not recorded again.
 
 1. Record with Playwright, at the viewport's size so the text stays sharp. Keep one scene per recording, a few steps long.
 
