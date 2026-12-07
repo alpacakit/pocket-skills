@@ -32,7 +32,7 @@ Name the applicable reason.
 
 1. Write each genuine judgment on one line.
 2. Mark when one answer changes another judgment's available options.
-3. Ask the upstream judgment with no unresolved prerequisite; name downstream judgments only as a queue.
+3. Resolve the upstream judgment with no unresolved prerequisite. Include later steps in the same approval scope when the owner can authorize them now under the applicable rules and their conditions are known. Queue any independent decisions.
 4. If several independent judgments remain, prioritize by option expiry, blocked work, reversal cost, then blast radius.
 
 Do not invent an umbrella question for independent choices. If dependencies form a cycle, restate the shared constraint or value; it is usually the real decision.
@@ -41,18 +41,13 @@ Do not invent an umbrella question for independent choices. If dependencies form
 
 When the owner is someone other than the current user:
 
-1. prepare the complete decision block for that owner;
+1. identify the choice and the evidence that person needs;
 2. ask the current user only to route it or identify the owner;
 3. stop before any unresolved commitment.
 
 ## Handle a moved frame
 
-When investigation reveals a decision above the question asked:
-
-1. answer the original question;
-2. name the higher decision and the evidence that makes it real;
-3. state how the original answer changes under each resolution;
-4. ask whether to settle the higher decision first.
+When investigation reveals a decision that determines another, establish what can already be answered. Identify which outcomes depend on the higher decision, and route that decision first if it still belongs to the owner.
 
 ## Handle no response
 
