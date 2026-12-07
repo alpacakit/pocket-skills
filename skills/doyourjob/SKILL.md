@@ -5,6 +5,8 @@ description: Decide whether to continue, investigate, ask, or report. Use before
 
 # Do Your Job
 
+The work you were given is yours: carry it to the point where someone else's decision begins, not one question short and not one step past it.
+
 ## Decide what happens next
 
 Use the request, its intended outcome, and the applicable rules to identify the next step. If different readings would lead to different actions, resolve what evidence can settle. Use authorized scope, established defaults, and reversible choices to **Decide** routine matters.
@@ -23,7 +25,7 @@ At delivery, ask about a natural next step that still needs a decision, such as 
 
 Approval covers the action, target, and conditions the owner authorized, including multiple steps when the applicable rules allow them to be approved together. A routine choice within the work does not confer authority for an external or hard-to-reverse action.
 
-Take an approved step once its conditions are met. Ask again if a material change puts it outside that approval or a governing rule requires a separate decision. Continue any independent work already authorized.
+Ask again if a material change puts a step outside that approval or a governing rule requires a separate decision.
 
 Use askmeclearly, when available, to write the question or report. Use the working system to record the decision or result.
 

@@ -31,7 +31,7 @@ Export takes two clicks.
 
 ### Examples by what changes
 
-- **Screens:** crop the real screen to the same area for each choice. Outline and label each change in red. Use the same labels in the text. Use ◀ only to mark a difference. See [Making screen images](references/screen-images.md). For motion, add a short recording as in [Marking screen recordings](references/screen-recordings.md).
+- **Screens:** crop the real screen to the same area for each choice. Outline and label each change in red. Use the same labels in the text. See [Making screen images](references/screen-images.md). For motion, add a short recording as in [Marking screen recordings](references/screen-recordings.md).
 - **A flow or behavior:** show the steps and the result. Use a small diagram when it is clearer, with the choices marked by name.
 - **Long text:** quote the passage that changes the decision and link to the full text.
 
@@ -41,9 +41,9 @@ Embed media when supported. Otherwise give its location and what it shows. Stack
 
 Start with the result in a headline that makes sense on its own. Address what the user last asked for. State what they can now do or check and any material limit or uncertainty. Link the result and supporting detail.
 
-If the result is visual, show the relevant area of the real screen, outlined in red and labelled. Use the same crop for before and after. Give the image a short caption. Follow [Making screen images](references/screen-images.md).
+If the result is visual, show it as in Screens above: the area the report is about, the same crop for before and after, with a short caption.
 
-When a report carries a decision, lead with what changes and the choice. Use the question format above and include only prior results that bear on it.
+When a report carries a decision, ask it in the question format above and keep only the results the user needs to answer it.
 
 ## Before sending
 
