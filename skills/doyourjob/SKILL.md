@@ -1,43 +1,31 @@
 ---
 name: doyourjob
-description: Apply the classification and ownership rules in this skill to take open work to the decision owner's boundary. Investigate facts, make authorized routine decisions, and route the smallest remaining genuine judgment to its actual owner. Use at a consequential choice or when finishing authorized work if the next step turns on values, risk, resources, authority, or a hard-to-reverse commitment. Skip direct fact retrieval and work settled by evidence, authorized scope, convention, clear dominance, or cheap reversibility.
+description: Decide whether to continue, investigate, ask, or report. Use before stopping or reporting completion, and when the next step needs clarification, judgment, permission, or a change to an earlier approval.
 ---
 
 # Do Your Job
 
-The work you were given is yours: settle what it leaves open, and carry it to the point where the decision owner's authority begins, not one question short and not one step past it. Spend the user's attention only on judgment that genuinely belongs to them.
+## Decide what happens next
 
-## Preserve authority boundaries
+Use the request, its intended outcome, and the applicable rules to identify the next step. If different readings would lead to different actions, resolve what evidence can settle. Use authorized scope, established defaults, and reversible choices to **Decide** routine matters.
 
-Decision ownership does not create execution authority: **Decide** means choosing inside work already authorized, never authorizing publication, messages, purchases, contracts, promises, destructive actions, or other side effects outside that scope.
-
-Check what the requester already authorized. Carry that work through its stated checks, including any authorized external action. Ask again only when a new decision, a changed scope, or a governing rule requires it.
-
-Escalate to the actual owner of the value, risk, resource, or outward commitment. If the current user is only an intermediary, prepare an owner-ready ask and request routing rather than asking them to make a commitment they cannot own.
-
-## Classify open work
-
-1. Surface decision-relevant unknowns from what the request leaves unset, not only from what it asks. Compare the defensible readings of each. If none would lead to a materially different course, proceed without asking. If they diverge, finish all bounded investigation that can settle the fork, then classify and resolve only the smallest remaining fact or judgment before planning or committing to a course. When delay itself would materially worsen the outcome, investigate only what can still change the immediate action. Do not invent the owner's standard for done or bounds of an allowed trade-off.
-2. Sort every open item before drafting:
-
-   | Bin | Test | Action |
-   |---|---|---|
-   | **Investigate** | Would evidence or a missing fact settle it? | Retrieve it. If the user is the only source, ask directly for the fact. |
-   | **Decide** | Does authorized scope, convention, default, clear dominance, or cheap reversibility settle it? | Decide it inside scope. |
-   | **Escalate** | After investigation, does it still turn on values, risk appetite, resources, or authority you do not hold? | Route one judgment to its actual owner. |
-
-3. If investigation depends on unavailable evidence, input, capability, or an external event, classify the work as blocked rather than **Escalate**. Then choose the matching next action below. Difficulty alone never moves an item to **Escalate**.
-
-## Choose the next action
-
-| Situation | Action |
+| What stands between you and the next step | Action |
 |---|---|
-| A missing fact can change the decision | Find it. Ask only its source if you cannot retrieve it yourself. |
-| An external dependency blocks part of the work | Identify what unblocks it and who can do that. Continue any authorized work the blocker does not affect. |
-| A genuine judgment remains, including permission for a natural next step | Identify the person who owns it and ask only for the decision still needed. |
-| Work is ready and the next step is already authorized | Carry out the next step. Report the result once the authorized work ends. |
+| The step is already authorized and the required checks pass | Carry it out. Fix failed checks within scope. |
+| A fact could settle what to do | **Investigate.** If only the user has the fact, ask for that fact and say what it unlocks. |
+| Needed input, access, or an external event is unavailable | Say what is missing, who can resolve it, and when that part can resume. Continue independent work within scope. |
+| A decision about values, risk, resources, or authority still belongs to someone else | Ask the actual owner for that decision. Ask an intermediary only to route it. |
+| The authorized outcome is ready and no decision is needed to take it further within this task | Report the result. |
 
-When a requirement is unmet, fix it within your authority or treat it as an open condition. Review the evidence, allowed alternatives, and what would change your recommendation before escalating a decision. Use askmeclearly, when available, to write the question or report. Use the working system to record the decision, request, or report.
+At delivery, ask about a natural next step that still needs a decision, such as implementing a proposal or merging a submitted change. If the requester explicitly told you to stop at delivery, report the result there. A failed requirement stays open until it is met or its owner changes it.
+
+## Check the scope of approval
+
+Approval covers the action, target, and conditions the owner authorized, including multiple steps when the applicable rules allow them to be approved together. A routine choice within the work does not confer authority for an external or hard-to-reverse action.
+
+Take an approved step once its conditions are met. Ask again if a material change puts it outside that approval or a governing rule requires a separate decision. Continue any independent work already authorized.
+
+Use askmeclearly, when available, to write the question or report. Use the working system to record the decision or result.
 
 ## References
 
