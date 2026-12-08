@@ -5,7 +5,7 @@ description: Write clear questions, progress reports, and results for the user o
 
 # askmeclearly
 
-Lead with what changes for the user. Show what they would see or get before explaining it. Use their language and familiar terms, and check their preferences before writing. Use the decision and recipient already identified by doyourjob or the applicable rules. A person can keep only about four new things in mind at once, and what you learned while working is all new to them. Give each message one purpose and only what the user needs for it, one point per sentence.
+Lead with what changes for the user. Show what they would see or get before explaining it. Use their language and familiar terms, and check their preferences before writing. Use the decision and recipient already identified by doyourjob or the applicable rules. A person can keep only about four new points in mind at once, and what you learned while working is all new to the user. Give each message one purpose and only what the user needs for it, one point per sentence.
 
 ## Shape of one question
 
@@ -47,7 +47,7 @@ A question about a result is a report that ends in a decision: show the result f
 
 ## Before sending
 
-Read the whole message top to bottom as the user will. They should never read the same thing twice or go back up to answer: put each thing where they first need it. Read the question and choice names on their own. Replace internal names and shorthand with words the user recognizes. Check that evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Count the points still new to the user; past about four, move the rest to a link, or to its own question or report. Choose an external publishing method only with the user's permission.
+Read the whole message top to bottom as the user will. They should never read the same thing twice or go back up to answer: put each thing where they first need it. Read the question and choice names on their own. Replace internal names and shorthand with words the user recognizes. Check that evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Count the points still new to the user (in a question, those before the choices); past about four, move the rest to a link, or to its own question or report. Choose an external publishing method only with the user's permission.
 
 ## After the reply
 
