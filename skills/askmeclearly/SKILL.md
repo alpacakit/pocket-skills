@@ -5,7 +5,7 @@ description: Write clear questions, progress reports, and results for the user o
 
 # askmeclearly
 
-Lead with what changes for the user. Show what they would see or get before explaining it. Use their language and familiar terms, and check their preferences before writing. Use the decision and recipient already identified by doyourjob or the applicable rules. A person can keep only about four new points in mind at once, and what you learned while working is all new to the user. Give each message one purpose and only what the user needs for it, one point per sentence.
+Lead with what changes for the user. Show what they would see or get before explaining it. Use their language and familiar terms, and check their preferences before writing. Use the decision and recipient already identified by doyourjob or the applicable rules. A person can keep only about four new points in mind at once, and what you learned while working is all new to the user. Give each message one purpose and only what the user needs for it, one point per sentence. Put how you did and checked the work (tests, reviews, cleanup, what you left alone) in the work record or a linked file, even where a rule asks you to report it; in the message, name only a failure, a shortfall, or what is still unverified.
 
 ## Shape of one question
 
