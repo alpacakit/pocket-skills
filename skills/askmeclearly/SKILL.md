@@ -7,6 +7,14 @@ description: Write clear questions, progress reports, and results for the user o
 
 Lead with what changes for the user. Show what they would see or get before explaining it. Use their language and familiar terms, and check their preferences before writing. Use the decision and recipient already identified by doyourjob or the applicable rules. A person can keep only about four new points in mind at once, and what you learned while working is all new to the user. Give each message one purpose and only what the user needs for it, one point per sentence.
 
+## What to read
+
+| When | Read |
+|---|---|
+| A question or report shows something on a screen (choices that change it, a result, a fault found on it): before capturing and marking the screenshots | [references/screen-images.md](references/screen-images.md) |
+| What it shows moves or takes several steps on a screen: before recording it | [references/screen-recordings.md](references/screen-recordings.md) |
+| The user answered a question, and the answer may show a preference that matters for later work | [references/preferences.md](references/preferences.md) |
+
 ## Shape of one question
 
 **Where should Export go on the invoice list?**
@@ -31,7 +39,7 @@ Export takes two clicks.
 
 ### Examples by what changes
 
-- **Screens:** crop the real screen to the same area for each choice. Outline and label each change in red. Use the same labels in the text. See [Making screen images](references/screen-images.md). For motion, add a short recording as in [Marking screen recordings](references/screen-recordings.md).
+- **Screens:** show the real screen for each choice, cropped and marked as [references/screen-images.md](references/screen-images.md) says. For motion, add a short recording as [references/screen-recordings.md](references/screen-recordings.md) says.
 - **A flow or behavior:** show the steps and the result. Use a small diagram when it is clearer, with the choices marked by name.
 - **Long text:** quote the passage that changes the decision and link to the full text.
 
@@ -41,7 +49,7 @@ Embed media when supported. Otherwise give its location and what it shows. Stack
 
 Start with the result in a headline that makes sense on its own. Address what the user last asked for. State what they can now do or check and any material limit or uncertainty. Link supporting detail.
 
-As you would when reporting to a manager, show the result itself in the message before explaining it. For something seen, that is the real screen, before and after in the same crop, with a short recording when it moves. See [Making screen images](references/screen-images.md) and [Marking screen recordings](references/screen-recordings.md).
+As you would when reporting to a manager, show the result itself in the message before explaining it. For something seen, that is the real screen before and after, with a short recording when it moves, made as the screen rows of [What to read](#what-to-read) say.
 
 A question about a result is a report that ends in a decision: show the result first, then ask in the question format above.
 
@@ -51,15 +59,4 @@ Read the whole message top to bottom as the user will. They should never read th
 
 ## After the reply
 
-Read which choices and conditions the reply resolves. Use the working system to record the answer.
-
-## Learning preferences from the answers
-
-Keep only preferences that will matter for later decisions and work. Which option was chosen belongs in the work record.
-
-1. Line up the chosen options, the rejected options, and the reasons, and look for a shared idea (for example, rejects options that make the screen taller, picks the shorter wording).
-2. Make a new preference only from two or more answers in the same direction, or when the user says it applies beyond this question ("always", "from now on"). A single answer, however sound its reason, only supports an existing preference or goes into the work record as a "candidate".
-3. Find how this environment keeps the user's preferences (a memory folder or tool, instruction files, and so on) and save it under that system's rules, including whether confirmation is needed before writing. If the same preference, or one that extends the same idea to another context, already exists, revise that one instead of adding a new one. If you are about to cite the same answer as evidence for both an existing and a new preference, they are one preference — merge them. If you find no such system, put what you learned in the reply and let the user decide where to keep it.
-4. Each saved preference states the preference, the evidence (when, which question, which answer — pointing to a place that can be opened later), and how to use it next. Do not rewrite working rules (who decides what) because of a preference. If they should change, propose it in the reply.
-
-Tell the user in one or two lines what you learned and where you saved it.
+Read which choices and conditions the reply resolves. Use the working system to record the answer. When the answer may show a preference that matters for later work, read [references/preferences.md](references/preferences.md).

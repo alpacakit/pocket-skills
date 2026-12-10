@@ -37,14 +37,18 @@ only to gather evidence; implementation is a separate step. For the same
 unfinished Question and unchanged snapshot, reuse green artifacts rather than
 scanning again.
 
-## Reference ownership
+## What to read
 
-- [Write the Question](references/question.md) owns Question construction and
-  the shardable search model.
-- [Reduction](references/reduction.md) owns reducer invocation, artifacts,
-  versions, closure, budgeting, narrow bundles, and action validation.
-- [Synthesize and Verify](references/protocol.md) owns post-reduction source
-  verification and final reporting.
+Each reference owns the rules of its stage; this file does not restate them.
+
+| When | Read |
+|---|---|
+| Before writing the Question (step 1) | [references/question.md](references/question.md) |
+| After the review packet is built (step 4), to plan, run, and validate the reduction, and when choosing the reducer by a trial | [references/reduction.md](references/reduction.md) |
+| A reduction plan is not `ready` | [references/reduction.md#plan-the-reduction](references/reduction.md#plan-the-reduction) |
+| A reducer run stops, is interrupted, or ends closure-red, or you want to plan another reduction: before rerunning, replanning, or touching any reduction artifact | [references/reduction.md#immutable-attempts-and-the-semantic-cap](references/reduction.md#immutable-attempts-and-the-semantic-cap), [#run-resume-and-inspect](references/reduction.md#run-resume-and-inspect), and [#new-experiments-and-sibling-directories](references/reduction.md#new-experiments-and-sibling-directories) |
+| Continuing a scan whose reduction was planned by an older version | [references/reduction.md#continue-a-scan-from-an-older-reduction-contract](references/reduction.md#continue-a-scan-from-an-older-reduction-contract) |
+| Only after the whole reduction validates green: to verify source evidence, write the answer, and before any change the answer proposes | [references/protocol.md](references/protocol.md) |
 
 ## 1. Define the Question and scope
 
@@ -114,30 +118,10 @@ After green scout validation, build the packet:
 python3 "<skill-dir>/scripts/build_review_packet.py" "<plan.json>"
 ```
 
-Then follow [Reduction](references/reduction.md): plan, run the label and
-accounting jobs, and validate the complete reduction. A plan that is not `ready`
-(`label_input_overflow` or `atomic_unit_overflow`) is a closed capacity failure:
-do not read a partial packet, split a group, lower a reserve, or invent a
-fallback. When no reducer candidate fits, the way forward is new scans over
-smaller populations; tell the user that scouting is repeated. Follow
-[Synthesize and Verify](references/protocol.md) only after the
-whole reduction closes green; green label or accounting jobs alone are not
-success. A green validator result is not semantic truth, and no mutation is
-allowed before current-source verification and the action validator. A
-shape-valid closure-red attempt is not success: preserve its semantic terminal
-artifact. The whole reduction experiment stops permanently after two such
-attempts in total across all of its label and accounting jobs. If a run is
-interrupted, rerun the same command on the same plan; it re-checks every earlier
-label result before starting anything, never re-runs a green job, and an
-interrupted model call resumes with the next attempt. An attempt left with a raw
-result but no receipt stops the reduction closed: keep every artifact, find that
-attempt under `attempts/<job>/`, and report its path to the reduction's owner.
-Never delete, edit, or replan reduction artifacts to get past a stop, and do not
-replan the same semantic inputs in a sibling directory. Change one of those
-semantic inputs deliberately before starting a new experiment. To continue a
-scan from an older reduction contract, reuse its green scouts and packet as
-described in
-[Reduction](references/reduction.md#continue-a-scan-from-an-older-reduction-contract).
+Then plan, run, and validate the reduction as [references/reduction.md](references/reduction.md)
+says. Go on to [references/protocol.md](references/protocol.md) only after
+`validate_reduction.py` closes the whole reduction green. When a plan is not `ready` or a run stops, read the matching row of
+[What to read](#what-to-read) before doing anything else.
 Keep every generated packet and reduction artifact inside its scan directory.
 Export a completed result elsewhere only when the user asks for that
 destination, or to keep the evidence described below.
