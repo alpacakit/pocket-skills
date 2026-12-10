@@ -507,8 +507,8 @@ subprocess: it reuses each green job without starting one and continues with the
 first unfinished job from its next attempt number. Any attempt, result, or
 partition beyond the first unfinished label that the earlier results cannot
 explain stops the run closed. An attempt left with a raw result but no receipt
-stops the run instead, as described above. Never delete or re-plan a reduction
-directory to restart it.
+stops the run instead, as described above. Never delete, edit, or re-plan a reduction
+directory or its artifacts to restart it or to get past a stop.
 
 The planner, runner, and validator each rewrite `inspection.md` inside the
 reduction directory. It is the inspection entry point for the reduction stage:

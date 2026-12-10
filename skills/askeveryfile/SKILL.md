@@ -119,9 +119,8 @@ python3 "<skill-dir>/scripts/build_review_packet.py" "<plan.json>"
 ```
 
 Then plan, run, and validate the reduction as [references/reduction.md](references/reduction.md)
-says. Go on to [references/protocol.md](references/protocol.md) only after the
-whole reduction closes green; green label or accounting jobs alone are not
-success. When a plan is not `ready` or a run stops, read the matching row of
+says. Go on to [references/protocol.md](references/protocol.md) only after
+`validate_reduction.py` closes the whole reduction green. When a plan is not `ready` or a run stops, read the matching row of
 [What to read](#what-to-read) before doing anything else.
 Keep every generated packet and reduction artifact inside its scan directory.
 Export a completed result elsewhere only when the user asks for that

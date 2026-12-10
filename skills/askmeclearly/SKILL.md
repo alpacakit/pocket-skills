@@ -11,8 +11,8 @@ Lead with what changes for the user. Show what they would see or get before expl
 
 | When | Read |
 |---|---|
-| A choice or a result changes a screen: before capturing and marking the screenshots | [references/screen-images.md](references/screen-images.md) |
-| What changes moves or takes several steps on a screen: before recording it | [references/screen-recordings.md](references/screen-recordings.md) |
+| A question or report shows something on a screen (choices that change it, a result, a fault found on it): before capturing and marking the screenshots | [references/screen-images.md](references/screen-images.md) |
+| What it shows moves or takes several steps on a screen: before recording it | [references/screen-recordings.md](references/screen-recordings.md) |
 | The user answered a question, and the answer may show a preference that matters for later work | [references/preferences.md](references/preferences.md) |
 
 ## Shape of one question

@@ -3,7 +3,7 @@
 `scripts/annotate.mjs` crops every choice's screenshot to one shared area and draws the red boxes and labels on it, so the user's eye lands on the change. It works on any PNG, whatever captured it, and needs only Node 18.3 or later: nothing to install.
 
 1. Capture each choice at full size with what this environment has: browser automation for a web page, the OS screenshot command for a desktop app (on macOS `screencapture -l <window id>`), the simulator's screenshot command for a phone app. For an option that is not built yet, apply its look to the real screen (in the page, a test build, a mock) and capture that; never draw a screen by hand. Record where each change is, in the screenshot's coordinates or in CSS pixels from the page (`getBoundingClientRect()`).
-2. Write a spec next to the screenshots. Box only what differs between the compared choices; an unchanged reference can be left unmarked. A label identifies the same area or step as the bullets, in a few words (about 24 characters, or 12 wide CJK ones), for example `Review · green`.
+2. Write a spec next to the screenshots. Box only what differs between the compared choices; an unchanged reference can be left unmarked. A label uses the same words the text uses for that area or step, in a few words (about 24 characters, or 12 wide CJK ones), for example `Review · green`.
 
    ```json
    {
