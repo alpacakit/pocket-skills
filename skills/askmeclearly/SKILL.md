@@ -49,7 +49,13 @@ Embed media when supported. Otherwise give its location and what it shows. Stack
 
 Start with the result in a headline that makes sense on its own. Address what the user last asked for. State what they can now do or check and any material limit or uncertainty. Link supporting detail.
 
-As you would when reporting to a manager, show the result itself in the message before explaining it. For something seen, that is the real screen before and after, with a short recording when it moves, made as the screen rows of [What to read](#what-to-read) say.
+As you would when reporting to a manager, show the result itself in the message before explaining it, keeping full views and supporting files one step away:
+
+- **Existing screen changed:** show the current state focused and marked on what changed ([references/screen-images.md](references/screen-images.md)), with a short recording when it moves ([references/screen-recordings.md](references/screen-recordings.md)); leave "before" to version comparison when the working tool has it.
+- **New screen or full layout:** show the built screen, adding focused crops where text inside the full screen is too small to read at the reader's width.
+- **Revised text or document:** show the diff or changed passages against the last version the reader saw (not only the latest intermediate edit) and link the full text.
+
+For a new document, flow, command, or data output, show the main part, steps, or real input and output as in [Examples by what changes](#examples-by-what-changes).
 
 A question about a result is a report that ends in a decision: show the result first, then ask in the question format above.
 
