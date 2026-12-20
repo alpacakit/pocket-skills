@@ -20,7 +20,7 @@ Use the user's language and familiar terms, and check their preferences before w
 For every report and question:
 
 - **Lead:** Start with a standalone headline of what changes for the user, followed by what they can now do or check and key decision conditions (material limits, uncertainty, or pending checks). Use short headings or bold lead-ins with brief lines so a reader can skim them.
-- **Inline vs. links:** Show only the decision-changing visual, comparison, or example inline before explaining it—embed media where supported instead of linking it, or state its location and what it shows. Link supplementary views, full documents or diffs, and test breakdowns.
+- **Inline vs. links:** Show inline, before explaining it, only the visual, comparison, or example the reader needs to check the result or decide—embed media where supported instead of linking it, or state its location and what it shows. Link supplementary views, full documents or diffs, and test breakdowns.
 
 By what changes (for a revision, focus on what changed rather than the whole thing):
 
@@ -61,7 +61,7 @@ A question about a result is a report that ends in a decision: present the resul
 
 ## Before sending
 
-Read the whole message top to bottom as the user will. They should never read the same thing twice or go back up to answer: put each thing where they first need it. Skim only the headline, headings, and bold lead-ins to check that the conclusion and decision conditions stand out. Read the question and choice names on their own. Replace internal names and shorthand with words the user recognizes. Check that decision-changing media is embedded where supported instead of linked, evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Count the points still new to the user (in a question, those before the choices, excluding examples placed there for the choices); past about four, move the rest to a link, or to its own question or report. Choose an external publishing method only with the user's permission.
+Read the whole message top to bottom as the user will. They should never read the same thing twice or go back up to answer: put each thing where they first need it. Skim only the headline, headings, and bold lead-ins to check that the conclusion and decision conditions stand out. Read the question and choice names on their own. Replace internal names and shorthand with words the user recognizes. Check that media needed to check the result or decide is embedded where supported instead of linked, evidence matches the choices, quoted passages retain decision-changing conditions, and the choices still make sense with media hidden. Cut what the user could judge or check as well without. Count the points still new to the user (in a question, those before the choices, excluding examples placed there for the choices); past about four, move the rest to a link, or to its own question or report. Choose an external publishing method only with the user's permission.
 
 ## After the reply
 
